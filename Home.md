@@ -1,4 +1,4 @@
-# Welcome into my home: 243122-STIW3054-A172-A1 wiki!
+# Welcome to my home: 243122-STIW3054-A172-A1 wiki!
 
 ## The submission follow the guideline as below:
 
