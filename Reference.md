@@ -4,3 +4,5 @@ Datsabk. (2016, December 29). Apache POI – Reading and Writing Excel file in J
 
 Madan712. (2012). Read / Write Excel file (.xls or .xlsx) using Apache POI. Retrieved March 18, 2018, from https://gist.github.com/madan712/3912272
 
+Parker, R., Budholiya, A., Jackson, R., Anderson, B., & Bradshaw, N. (2013, October 02). GitHub For Beginners: Commit, Push And Go. Retrieved March 19, 2018, from https://readwrite.com/2013/10/02/github-for-beginners-part-2/
+
